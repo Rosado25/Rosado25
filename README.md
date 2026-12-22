@@ -39,13 +39,13 @@
 
 <div align="center">
 
-  <img src="https://skill-icons-v2.vercel.app/api/icons?i=c,java,js,html,css,jquery,mongodb,mysql,androidstudio,arduino,vagrant&perline=12" />
+  <img src="https://skills.syvixor.com/api/icons?i=c,java,javascript,html,css,jquery,mongodb,mysql,androidstudio,arduino,vagrant,fastapi&perline=12" />
   <br />
-  <img src="https://skill-icons-v2.vercel.app/api/icons?i=php,py,dart,react,tailwind,vite,postgres,redis,bash,debian,virtualbox&perline=12" />
+  <img src="https://skills.syvixor.com/api/icons?i=php,python,go,dart,reactjs,tailwindcss,vite,postgresql,redis,bash,debian,virtualbox&perline=12" />
   <br />
-  <img src="https://skill-icons-v2.vercel.app/api/icons?i=flutter,sqlite,supabase,eclipse,json,git,github,gitlab,gtk,docker,kubernetes,plsql&perline=12" />
+  <img src="https://skills.syvixor.com/api/icons?i=flutter,sqlite,supabase,eclipseide,json,git,github,gitlab,docker,kubernetes,openshift,junit5&perline=12" />
   <br />
-  <img src="https://skill-icons-v2.vercel.app/api/icons?i=linux,maven,nodejs,npm,postman,powershell,vscode,ubuntu,vercel,spring,n8n,api&perline=12" />
+  <img src="https://skills.syvixor.com/api/icons?i=linux,apachemaven,nodejs,npm,postman,powershell,visualstudiocode,ubuntu,vercel,spring,n8n,neo4j&perline=12" />
 
   
 </div>
